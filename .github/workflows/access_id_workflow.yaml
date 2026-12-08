@@ -1,0 +1,10 @@
+name: Access ID Workflow
+
+on: push
+
+jobs:
+  access-id-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print Access ID
+        run: echo "The ACCESS_ID is ${{ vars.ACCESS_ID }}"
